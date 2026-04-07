@@ -1,0 +1,155 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "Mona Sans",
+      "role": "body"
+    },
+    {
+      "family": "Helvetica Neue",
+      "role": "body"
+    }
+  ],
+  "colors": {
+    "primary": "#0D0C22",
+    "secondary": "#655C7A",
+    "accent": "#F8F8FC",
+    "background": "#FFFFFF",
+    "textPrimary": "#808080",
+    "link": "#060318"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Mona Sans",
+      "heading": "Mona Sans"
+    },
+    "fontStacks": {
+      "heading": [
+        "Mona Sans",
+        "Helvetica Neue",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ],
+      "body": [
+        "Mona Sans",
+        "Helvetica Neue",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ],
+      "paragraph": [
+        "Mona Sans",
+        "Helvetica Neue",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ]
+    },
+    "fontSizes": {
+      "h1": "24px",
+      "h2": "24px",
+      "body": "20px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "8px"
+  },
+  "components": {
+    "input": {
+      "background": "transparent",
+      "textColor": "#060318",
+      "borderColor": null,
+      "borderRadius": "12px",
+      "borderRadiusCorners": {
+        "topLeft": "12px",
+        "topRight": "12px",
+        "bottomRight": "12px",
+        "bottomLeft": "12px"
+      },
+      "shadow": "none"
+    },
+    "buttonPrimary": {
+      "background": "#F8F8FC",
+      "textColor": "#0D0C22",
+      "borderRadius": "16px",
+      "borderRadiusCorners": {
+        "topLeft": "16px",
+        "topRight": "16px",
+        "bottomRight": "16px",
+        "bottomLeft": "16px"
+      },
+      "shadow": "none"
+    },
+    "buttonSecondary": {
+      "background": "#FFFFFF",
+      "textColor": "#0D0C22",
+      "borderColor": "#E7E7E9",
+      "borderRadius": "10000000px",
+      "borderRadiusCorners": {
+        "topLeft": "10000000px",
+        "topRight": "10000000px",
+        "bottomRight": "10000000px",
+        "bottomLeft": "10000000px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "File saved at: attached_assets/logo.svg",
+    "favicon": "File saved at: attached_assets/favicon.svg",
+    "ogImage": "File saved at: attached_assets/ogImage.png",
+    "logoHref": "File saved at: attached_assets/logoHref.html",
+    "logoAlt": "Dribbble: the community for graphic design"
+  },
+  "__llm_logo_reasoning": {
+    "selectedIndex": 8,
+    "reasoning": "Selected #8 because it is visible, medium-sized, and links to the homepage, matching the brand 'Dribbble'.",
+    "confidence": 0.95,
+    "source": "llm"
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": 3,
+      "text": "Hire a Top App Development Agency\n                \n\n                \n                  Browse agenci",
+      "reasoning": "Button #3 has a vibrant blue background (#F8F8FC) and action-oriented text 'Hire a Top App Development Agency', making it the most prominent CTA."
+    },
+    "secondary": {
+      "index": 0,
+      "text": "Start a Project Brief",
+      "reasoning": "Button #0 has a different background color (#FFFFFF) and serves as a secondary action with the text 'Start a Project Brief'."
+    },
+    "confidence": 0.9
+  },
+  "personality": {
+    "tone": "modern",
+    "energy": "medium",
+    "targetAudience": "designers and creative professionals"
+  },
+  "designSystem": {
+    "framework": "custom",
+    "componentLibrary": ""
+  },
+  "confidence": {
+    "buttons": 0.9,
+    "colors": 0.9,
+    "overall": 0.9
+  },
+  "__llm_metadata": {
+    "logoSelection": {
+      "llmCalled": true,
+      "llmSucceeded": true,
+      "finalSource": "llm",
+      "rawLogoSelection": {
+        "selectedLogoIndex": 8,
+        "selectedLogoReasoning": "Selected #8 because it is visible, medium-sized, and links to the homepage, matching the brand 'Dribbble'.",
+        "confidence": 0.95
+      }
+    },
+    "buttonClassification": {
+      "llmCalled": true,
+      "llmSucceeded": true
+    }
+  }
+}

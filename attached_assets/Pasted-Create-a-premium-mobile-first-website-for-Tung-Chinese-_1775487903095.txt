@@ -1,0 +1,116 @@
+Create a premium, mobile-first website for Tung Chinese Cuisine in Kigali, Rwanda.
+
+This is not a generic startup landing page. It is a polished restaurant website for a real Chinese restaurant inside/associated with Century Park in Nyarutarama, with a lush garden setting, private dining rooms, strong family appeal, event potential, and authentic Chinese cuisine. The site should feel cinematic, editorial, warm, and distinctive to Kigali.
+
+Core business facts to use:
+- Name: Tung Chinese Cuisine
+- Location: KG 13 Ave, Nyarutarama, Kigali, Rwanda
+- Public positioning: authentic Chinese cuisine, seafood, Asian dishes, vegetarian/vegan-friendly options
+- Experience highlights: garden dining, private dining, outdoor seating, family-friendly atmosphere, kids/play area, parking, takeout/delivery, lunch and dinner
+- Publicly listed hours in multiple sources: daily around 10:00 AM to 10:00 PM
+- Important: phone numbers and emails are inconsistent across public sources, so put all contact details in a single editable config/content file and make them easy to update without redesigning the site
+- Do not invent history, awards, chef bios, or testimonials that are not provided
+
+Design direction:
+- Visual mood: refined Chinese hospitality meets Kigali garden serenity
+- Avoid a generic AI SaaS layout
+- Avoid cliché dragons and tacky red-and-gold overload
+- Express identity through lacquer red, deep tea brown, warm ivory, dark walnut, soft jade accents, brushed brass details, subtle lattice patterns, porcelain-like textures, and warm evening garden lighting
+- Use an elegant serif headline font paired with a clean modern sans-serif for body copy
+- Create a layered, editorial composition with asymmetry, depth, and breathing room
+- Use subtle animation only where meaningful: gentle fade/reveal, floating steam-like motion, parallax on garden imagery, elegant hover states
+- The site must feel handcrafted, not template-driven
+
+Site goals:
+- Make visitors want to reserve immediately
+- Make the atmosphere memorable
+- Make the menu easy to browse
+- Make family dining, private dining, and event hosting feel like major advantages
+- Make location, hours, and reservation actions obvious in under 5 seconds
+
+Required pages/sections:
+1. Hero section
+- Full-width cinematic hero with rich food photography and garden ambiance
+- Strong headline that feels specific, not generic
+- Clear CTAs: Reserve a Table, View Menu, WhatsApp / Call
+- Add a short subheading that positions Tung as one of Kigali’s standout Chinese dining destinations without making unverifiable claims
+
+2. Signature experience section
+- Showcase the restaurant’s real differentiators:
+  - authentic Chinese cuisine
+  - serene garden atmosphere
+  - private dining rooms
+  - family-friendly outdoor environment
+  - group celebrations / events
+- Use custom cards with strong imagery and short, vivid copy
+
+3. Menu preview
+- Build a beautiful text-based menu preview, not just menu images
+- Categories: Dim Sum / Starters, Signature Mains, Seafood, Noodles & Rice, Vegetarian, Drinks
+- Each category should show a few representative example dishes with short descriptions and prices as editable placeholders
+- Include a “Full Menu” CTA
+- Structure the content so the menu can later be updated from one data file
+
+4. Space and atmosphere section
+- Emphasize indoor dining, outdoor garden seating, private rooms, and evening ambiance
+- Use a gallery layout that feels like a restaurant editorial, not a stock photo grid
+- Include a short “perfect for” row: family lunches, business dinners, birthdays, private events
+
+5. Family and events section
+- Make this a serious conversion area
+- Highlight children-friendly outdoor setting, celebrations, corporate lunches/dinners, and private gatherings
+- Include an inquiry CTA for group bookings and events
+
+6. Story section
+- Tell a restrained, elegant brand story about authentic Chinese cooking in Kigali, fresh ingredients, hospitality, and atmosphere
+- Keep it believable and specific
+- If facts are uncertain, write copy that is tasteful and editable rather than invented
+
+7. Reviews / social proof section
+- Do not fabricate quotes
+- Create a design pattern for review cards and use short paraphrased theme labels such as “Loved for the garden,” “Great for families,” “Private dining convenience,” “Strong menu variety”
+- Make this content easy to replace with verified quotes later
+
+8. Contact and visit section
+- Prominent map embed area
+- Address, hours, parking, reservation actions
+- Show one primary phone CTA and one WhatsApp CTA from editable config
+- Add “Open daily” presentation if configured
+- Make this section very strong on mobile
+
+9. Footer
+- Quick links
+- Hours
+- Contact
+- Social links
+- Structured for local SEO
+
+Technical and UX requirements:
+- Fully responsive on mobile, tablet, and desktop
+- Excellent typography rhythm and spacing
+- Fast-loading and image-conscious
+- Accessible contrast and keyboard-friendly navigation
+- Sticky reservation CTA on mobile
+- Clean component structure
+- Put business content in a dedicated editable file such as siteContent.ts or content.json
+- Use semantic HTML and strong local SEO metadata for “Chinese restaurant Kigali”, “Chinese food Nyarutarama”, and related intent
+- Include Open Graph metadata and polished favicon handling
+- Add tasteful hover and scroll behavior, not gimmicks
+
+Creative references to blend:
+- The immersive atmosphere and brand-world feeling of top Chinese restaurant sites like Mott 32
+- The conversion clarity, menu usability, and location flow of Din Tai Fung
+- The practical local relevance of Kigali dining: trust, location, reservation ease, WhatsApp, family outings, events
+
+Copy tone:
+- Confident, warm, refined, sensory
+- No generic marketing filler
+- No “welcome to our amazing restaurant” clichés
+- No lorem ipsum
+- No fake luxury language
+
+Output:
+- Build the full front-end
+- Include polished placeholder visuals if real assets are unavailable
+- Make every text/image/contact field easy to replace later
+- Prioritize originality, atmosphere, and conversion clarity over generic completeness
